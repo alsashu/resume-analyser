@@ -1,0 +1,23 @@
+John Smith
+john.smith@email.com
+(555) 123-4567
+San Francisco, CA
+
+EXPERIENCE
+Senior Developer at TechCorp (2019-2024)
+- Led development of React-based web applications
+- Built RESTful APIs using Node.js and Express
+- Worked with PostgreSQL databases
+- Mentored 3 junior developers
+
+Software Engineer at StartupXYZ (2017-2019)
+- Developed Python applications using Django
+- Implemented user authentication systems
+- Collaborated using Git workflows
+
+SKILLS
+JavaScript, React, Node.js, Python, Django, PostgreSQL, Git, HTML, CSS
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of California, Berkeley (2017)

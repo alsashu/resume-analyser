@@ -1,0 +1,23 @@
+Senior Software Engineer - Remote
+
+We are seeking a Senior Software Engineer to join our growing team.
+
+Required Skills:
+- JavaScript, React, Node.js
+- Python, Django or Flask
+- SQL databases (PostgreSQL preferred)
+- REST API development
+- Git version control
+
+Experience: 5+ years of software development experience
+
+Education: Bachelor's degree in Computer Science or related field
+
+Location: Remote (US timezone preferred)
+
+Responsibilities:
+- Design and develop scalable web applications
+- Collaborate with cross-functional teams
+- Write clean, maintainable code
+- Participate in code reviews
+- Mentor junior developers

@@ -1,0 +1,22 @@
+Mike Chen
+m.chen@email.com
+(555) 456-7890
+Seattle, WA
+
+WORK EXPERIENCE
+Software Developer at CloudTech (2021-2024)
+- Developed microservices using Java and Spring Boot
+- Worked with MongoDB and Redis
+- Implemented authentication with OAuth2
+
+Intern Developer at DataCorp (2020-2021)
+- Built data visualization tools using D3.js
+- Worked with Python for data processing
+- Used SQLite for local data storage
+
+SKILLS
+Java, Spring Boot, Python, JavaScript, D3.js, MongoDB, Redis, SQLite, Git
+
+EDUCATION
+Bachelor of Science in Information Technology
+University of Washington (2020)

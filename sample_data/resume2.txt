@@ -1,0 +1,25 @@
+Sarah Johnson
+sarah.j@email.com
+(555) 987-6543
+Austin, TX
+
+PROFESSIONAL EXPERIENCE
+Full Stack Developer - InnovateTech (2020-2024)
+- Built modern web applications using React and Node.js
+- Designed database schemas in PostgreSQL
+- Implemented CI/CD pipelines
+- Created comprehensive API documentation
+
+Junior Developer - WebSolutions (2018-2020)
+- Developed web applications using JavaScript and Python
+- Used Flask framework for backend development
+- Worked with MySQL databases
+
+TECHNICAL SKILLS
+JavaScript, React, Vue.js, Node.js, Python, Flask, PostgreSQL, MySQL, Git, Docker
+
+EDUCATION
+Master of Computer Science
+University of Texas at Austin (2018)
+Bachelor of Engineering in Software Engineering
+Texas A&M University (2016)
